@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.leclowndu93150.terrariadamage.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "terrariadamage.refmap.json",
+  "mixins": [
+    "PlayerAttackSpeedMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

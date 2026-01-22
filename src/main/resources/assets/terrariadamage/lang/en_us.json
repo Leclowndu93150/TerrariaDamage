@@ -1,0 +1,10 @@
+{
+  "attribute.terrariadamage.melee_damage_bonus": "Melee Damage Bonus",
+  "attribute.terrariadamage.ranged_damage_bonus": "Ranged Damage Bonus",
+  "attribute.terrariadamage.magic_damage_bonus": "Magic Damage Bonus",
+  "attribute.terrariadamage.summon_damage_bonus": "Summon Damage Bonus",
+  "attribute.terrariadamage.all_damage_bonus": "All Damage Bonus",
+  "attribute.terrariadamage.knockback_bonus": "Knockback Bonus",
+  "attribute.terrariadamage.attack_speed_bonus": "Attack Speed Bonus",
+  "attribute.terrariadamage.crit_chance": "Crit Chance"
+}

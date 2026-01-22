@@ -1,0 +1,21 @@
+{
+  "item": "minecraft:iron_chestplate",
+  "modifiers": [
+    {
+      "attribute": "terrariadamage:melee_damage_bonus",
+      "uuid": "a1b2c3d4-0002-4a5b-8c9d-0e1f2a3b4c5d",
+      "name": "Iron Armor Melee Bonus",
+      "amount": 0.08,
+      "operation": "multiply_total",
+      "slot": "chest"
+    },
+    {
+      "attribute": "terrariadamage:knockback_bonus",
+      "uuid": "c3d4e5f6-0002-6c7d-0e1f-2a3b4c5d6e7f",
+      "name": "Iron Armor Knockback Bonus",
+      "amount": 0.15,
+      "operation": "multiply_total",
+      "slot": "chest"
+    }
+  ]
+}

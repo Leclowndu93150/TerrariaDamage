@@ -1,0 +1,21 @@
+{
+  "item": "minecraft:iron_leggings",
+  "modifiers": [
+    {
+      "attribute": "terrariadamage:melee_damage_bonus",
+      "uuid": "a1b2c3d4-0003-4a5b-8c9d-0e1f2a3b4c5d",
+      "name": "Iron Armor Melee Bonus",
+      "amount": 0.06,
+      "operation": "multiply_total",
+      "slot": "legs"
+    },
+    {
+      "attribute": "terrariadamage:attack_speed_bonus",
+      "uuid": "d4e5f6a7-0003-7d8e-1f2a-3b4c5d6e7f8a",
+      "name": "Iron Armor Attack Speed Bonus",
+      "amount": 0.10,
+      "operation": "multiply_total",
+      "slot": "legs"
+    }
+  ]
+}
